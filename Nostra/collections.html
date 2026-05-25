@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nostra - Collections</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <h1>Nostra</h1>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="collections.html">Collections</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="collection-header">
+        <h2>Our Collections</h2>
+
+        <!-- Search -->
+        <input type="text" id="searchInput" placeholder="Search products...">
+
+        <!-- Filter -->
+        <select id="filterSelect">
+            <option value="all">All Categories</option>
+            <option value="men">Men</option>
+            <option value="women">Women</option>
+            <option value="kids">Kids</option>
+        </select>
+    </section>
+
+    <!-- Products -->
+    <section class="products" id="productContainer">
+
+        <div class="product-card" data-category="men">
+            <img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518" alt="">
+            <h3>Men T-Shirt</h3>
+            <p>₹799</p>
+        </div>
+
+        <div class="product-card" data-category="women">
+            <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c" alt="">
+            <h3>Women Dress</h3>
+            <p>₹1499</p>
+        </div>
+
+        <div class="product-card" data-category="kids">
+            <img src="https://images.unsplash.com/photo-1519238263530-99bdd11df2ea" alt="">
+            <h3>Kids Wear</h3>
+            <p>₹599</p>
+        </div>
+
+        <div class="product-card" data-category="men">
+            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f" alt="">
+            <h3>Men Hoodie</h3>
+            <p>₹1299</p>
+        </div>
+
+        <div class="product-card" data-category="women">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b" alt="">
+            <h3>Women Jacket</h3>
+            <p>₹1899</p>
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
